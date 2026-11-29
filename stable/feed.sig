@@ -2,5 +2,5 @@
   "typ": "altis-feed/1",
   "kid": "arsya-rel-1",
   "alg": "Ed25519",
-  "sig": "fxgoEs_qr0AUHLdyo81sTNaJuEtbqneYk6-G4Ovg2yz2ybTg6keYmTU3oX3TNXUVknIkwFndj4jJQ-pkumStBA"
+  "sig": "lc2dv3abAR9ypfLiJrfVvOunrIn1eI7JV1wrQHU0lc6GCKgSN4TdmOH1GTfgTcc7BwGYhr3a32kHlbuGj5jGDg"
 }
