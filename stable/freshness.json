@@ -1,9 +1,9 @@
 {
-  "raw": "{\"expiresAt\":1797151026970,\"feedSha256\":\"4d315e87ff4cfd090135f4d8d37afbf68a169439b5f15644bc859f719827806c\",\"issuedAt\":1795941426970,\"seq\":4}",
+  "raw": "{\"expiresAt\":1797213606978,\"feedSha256\":\"4d315e87ff4cfd090135f4d8d37afbf68a169439b5f15644bc859f719827806c\",\"issuedAt\":1796004006978,\"seq\":5}",
   "env": {
     "typ": "altis-timestamp/1",
     "kid": "arsya-ts-2",
     "alg": "Ed25519",
-    "sig": "h8_-xhWpSnNWiXeiub1x0rHE0gbjzvY_VtJGUd3cikGiYm8tfnrry76Dm8PyoJe0Qc8DWVBka4ppLaHd8PzjDg"
+    "sig": "euyP3Rg0gLNk7ocBgCFjFrhwKZcqX4K5MAx6_rPqDUk1Cpcep1b3o82LANS4MjVA5vXRquOnr-VG9A6bcMYLBw"
   }
 }
